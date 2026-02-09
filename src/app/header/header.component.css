@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: pink;
+    height: 120px;
+    display: flex;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+header img {
+    height: 120px;
+}
+
+ul {
+    text-align: center;
+    display: flex;
+    padding-right: 2rem;
+}
+
+li {
+    display: flex;
+    padding: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+a:hover {
+    color: #555;
+    transition: 0.3s;
+    scroll-behavior: smooth;
+}

@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+main{
+    margin-top: 2rem;
+}
+
+/* Carousel*/
+#section-banners .carousel-item{
+    height: 500px;
+}
+
+#section-banners .carousel-item img {
+    width: 100%;
+    height: 100%; 
+    /* object-fit: cover; */
+}
+
+#section-banners .carousel-inner {
+    height: 500px;
+    overflow: hidden;
+}
+
+.carousel-control-prev {
+    margin-left: 50px;
+}
+
+.carousel-control-next {
+    margin-right: 50px;
+} 
+
+h1{
+    text-align: center;
+    margin-top: 3rem;
+    font-weight: bold;
+    font-size: 2.5rem;
+}
+
+/* Jogos */
+.cards{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12rem;
+    margin-top: 3rem;
+}
+
+.card-body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.cards img{
+    width: 100%;
+    height: 45vh;
+}
+
+.cards h5, .cards p{
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+
+.cards span{
+    font-size: 1.5rem;
+    color: red;
+    font-weight: bold;
+}
+
+.cards button{
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+
+
