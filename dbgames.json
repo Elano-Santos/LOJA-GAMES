@@ -1,0 +1,25 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "produto": "Jogo 1",
+      "preco": 99.9,
+      "foto": "jogo1.PNG",
+      "descricao": "Descrição do Jogo 1"
+    },
+    {
+      "id": 2,
+      "produto": "Jogo 2",
+      "preco": 129.9,
+      "foto": "jogo2.PNG",
+      "descricao": "Descrição do Jogo 2"
+    },
+    {
+      "id": 3,
+      "produto": "Jogo 3",
+      "preco": 149.9,
+      "foto": "jogo3.PNG",
+      "descricao": "Descrição do Jogo 3"
+    }
+  ]
+}
