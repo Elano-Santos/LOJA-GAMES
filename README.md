@@ -12,8 +12,8 @@ O projeto simula uma loja de games com sistema de login e área restrita para ge
 ### Lista de Produtos
 ![Lista de Produtos](./screenshots/lista-produto.png)
 
-### Área Restrita
-![Área Restrita](./screenshots/area-restrita.png)
+### Cadastro de Produtos
+![Área Restrita](./screenshots/cadastro-produto.png)
 
 ## Funcionalidades
 
