@@ -1,27 +1,58 @@
-# LOJAGAMES
+# Loja de Games - Angular
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.0.4.
+Aplicação desenvolvida durante meus estudos de Angular no SENAI.
 
-## Development server
+O projeto simula uma loja de games com sistema de login e área restrita para gerenciamento de produtos.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Funcionalidades
 
-## Code scaffolding
+- Listagem de produtos na página inicial
+- Listagem de produtos na área restrita
+- Cadastro de produtos
+- Edição de produtos
+- Exclusão de produtos
+- Sistema de login
+- Proteção de rotas com Guards
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Tecnologias utilizadas
 
-## Build
+- Angular
+- TypeScript
+- HTML
+- CSS
+- JSON Server
+- Postman
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Conceitos aplicados
 
-## Running unit tests
+- Consumo de API REST
+- Requisições HTTP (GET, POST, PUT, DELETE)
+- Estrutura de Services
+- Controle de acesso com Guards
+- Organização de componentes
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Como executar o projeto
 
-## Running end-to-end tests
+### 1. Instalar dependências
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+```bash
+npm install
+```
 
-## Further help
+### 2. Iniciar o JSON Server
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+json-server --watch db.json
+```
+
+### 3. Rodar a aplicação
+
+```bash
+ng serve
+```
+
+### 4. Acessar no navegador
+
+```
+http://localhost:4200
+```
