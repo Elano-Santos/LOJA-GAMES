@@ -10,7 +10,7 @@ O projeto simula uma loja de games com sistema de login e área restrita para ge
 ![Tela de Login](./screenshots/login.png)
 
 ### Lista de Produtos
-![Lista de Produtos](./screenshots/lista-produtos.png)
+![Lista de Produtos](./screenshots/lista-produto.png)
 
 ### Área Restrita
 ![Área Restrita](./screenshots/area-restrita.png)
