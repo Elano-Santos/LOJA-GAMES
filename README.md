@@ -67,3 +67,10 @@ ng serve
 ```
 http://localhost:4200
 ```
+
+## Melhorias futuras
+
+- Melhorar validação dos formulários
+- Implementar autenticação com API real
+- Melhorar layout responsivo
+
