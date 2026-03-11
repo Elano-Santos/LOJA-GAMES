@@ -4,6 +4,17 @@ Aplicação desenvolvida durante meus estudos de Angular no SENAI.
 
 O projeto simula uma loja de games com sistema de login e área restrita para gerenciamento de produtos.
 
+## Screenshots
+
+### Tela de Login
+![Tela de Login](./screenshots/login.png)
+
+### Lista de Produtos
+![Lista de Produtos](./screenshots/lista-produtos.png)
+
+### Área Restrita
+![Área Restrita](./screenshots/area-restrita.png)
+
 ## Funcionalidades
 
 - Listagem de produtos na página inicial
