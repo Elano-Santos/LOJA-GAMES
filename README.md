@@ -67,6 +67,15 @@ ng serve
 ```
 http://localhost:4200
 ```
+## Página de login (acesso)
+usuário
+````
+aluno
+````
+senha
+````
+1234
+````
 
 ## Melhorias futuras
 
